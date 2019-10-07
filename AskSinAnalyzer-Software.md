@@ -1,6 +1,6 @@
 ### Firmware
 
-Projektverzeichnis: [AskSinAnalyzer](https://github.com/jp112sdl/AskSinAnalyzer)
+Jérômes Projektverzeichnis: [AskSinAnalyzer](https://github.com/jp112sdl/AskSinAnalyzer)
 
 
 ### Programmierung
