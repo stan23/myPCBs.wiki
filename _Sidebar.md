@@ -1,2 +1,3 @@
 # AskSinAnalyzer
-## [Hardware](/files/ASA_HW)
+## [Hardware](../ASA_HW)
+## [Bauanleitung](../ASA_Bauanleitung)
