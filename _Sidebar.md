@@ -1,5 +1,5 @@
 # AskSinAnalyzer
-## [Bestückungsvarianten](AskSinAnalyzer Bestückungsvarianten)
-## [Hardware](AskSinAnalyzer Hardware)
-## [Bauanleitung](AskSinAnalyzer Bauanleitung)
-## [Software](AskSinAnalyzer Software)
+## [Bestückungsvarianten](AskSinAnalyzer%20Bestückungsvarianten)
+## [Hardware](AskSinAnalyzer%20Hardware)
+## [Bauanleitung](AskSinAnalyzer%20Bauanleitung)
+## [Software](AskSinAnalyzer%20Software)
