@@ -1,5 +1,3 @@
-# Bauanleitung
-
 Alle Bauteile sind in SMD Bauform 805 gewählt, um das Löten per Hand zu erleichtern.
 
 Zuerst den ESP und den ATmega auflöten, die Markierung (kleiner Punkt) muss zur Beschriftung U22 zeigen.
