@@ -4,6 +4,8 @@ Zuerst den ESP und den ATmega auflöten, die Markierung (kleiner Punkt) muss zur
 Danach die anderen Bauteile (Kondensatoren, Widerstände, etc.) auflöten.
 Das große Pad unter dem ESP32-Modul muss nicht angelötet werden!
 
+Als Resonator Y21 kann entweder die große Bauform (CSTCC) oder die kleine (CSTCE) verwendet werden.
+
 Mit einem Multimeter messen ob kein Kurzschluss zwischen VCC und GND besteht (mehrere 10 k Widerstand sind okay).
 
 Das Auflöten des Funkmoduls kann vor oder nach dem Programmieren des ATmegas erfolgen, wichtig ist jedoch dass der Programmieradapter nur 3,3 V Versorgungsspannung bereitstellt.
