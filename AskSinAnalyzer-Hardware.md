@@ -7,9 +7,9 @@
 Bauteil                           | Bestellnummer    | Anzahl | Kommentar
 --------------------------------- | ---------------- | ------ | ---------
 C1, C2                            | T491B 22U 16     |   2    | -
-C3                                | ???              |   1    | -
+C3                                | X7R-G0805 10N    |   1    | -
 C4, C5, C7                        | X7R-G0805 100N   |   3    | für Variante 3 (USB-Debugging)
-C6                                | ???              |   1    | für Variante 3 (USB-Debugging)
+C6                                | T491B 4,7U 20    |   1    | für Variante 3 (USB-Debugging)
 C11, C13, C21                     | X5R-G0805 10/16  |   3    | -
 C12, C14, C15, C22, C23, C25, C26 | X7R-G0805 100N   |   7    | -
 C24                               | X7R-G0805 1,0/25 |   1    | -
