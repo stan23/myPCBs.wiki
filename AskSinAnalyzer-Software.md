@@ -17,7 +17,6 @@ In Bestückungsvariante 3 (mit FT245) lässt sich der ESP32 auch über den USB-P
 Mit dem ISP kann entweder direkt die Software aufgespielt werden, oder nur der Bootloader.
 Durch die Verwendung des Bootloaders kann die Software bequem über den FTDI-Adapter geändert werden.
 
-**Bei mir funktioniert momentan nur das Flashen per ISP!**
 
 Pin am ISP-Kabel | Bedeutung
 ---------------- | ----------
