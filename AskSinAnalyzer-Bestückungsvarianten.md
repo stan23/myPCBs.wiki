@@ -7,11 +7,11 @@ Variante 1 ist für die Meisten geeignet.
 
 
 ## 1. Spannungsversorgung über die Micro-USB-Buchse
-![](https://github.com/stan23/myPCBs/blob/master/AskSinAnalyzer/Bilder/AskSinAnalyzer_V2.0_Board_Option_1_direct_supply.png)
+![](https://github.com/stan23/myPCBs/blob/master/AskSinAnalyzer/Bilder/AskSinAnalyzer_V2.0_Board_Option_2_USB_for_supply_only.png)
 
 
 ## 2. Spannungsversorgung über Lötpads (5 Volt)
-![](https://github.com/stan23/myPCBs/blob/master/AskSinAnalyzer/Bilder/AskSinAnalyzer_V2.0_Board_Option_2_USB_for_supply_only.png)
+![](https://github.com/stan23/myPCBs/blob/master/AskSinAnalyzer/Bilder/AskSinAnalyzer_V2.0_Board_Option_1_direct_supply.png)
 
 
 ## 3. Debugging _und_ Spannungsversorgung über die Micro-USB-Buchse
