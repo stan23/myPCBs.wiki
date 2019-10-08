@@ -10,8 +10,8 @@ Mit einem Multimeter messen ob kein Kurzschluss zwischen VCC und GND besteht (me
 
 Das Auflöten des Funkmoduls kann vor oder nach dem Programmieren des ATmegas erfolgen, wichtig ist jedoch dass der Programmieradapter nur 3,3 V Versorgungsspannung bereitstellt.
 
-Die Lötbrücke JP22 muss geschlossen werden, sie ist die Verbindung zwischen dem TX-Ausgang des ATmega328p und dem RX2-Eingang des ESP32.
-JP21 kann offen bleiben, da diese Richtung momentan nicht benutzt wird.
+Die Lötbrücke JP2 muss geschlossen werden, sie ist die Verbindung zwischen dem TX-Ausgang des ATmega328p und dem RX2-Eingang des ESP32.
+JP1 kann offen bleiben, da diese Richtung momentan nicht benutzt wird.
 
 Bei den LEDs muss das kurze Beinchen (Kathode) ans quadratische Lötpad.
 
