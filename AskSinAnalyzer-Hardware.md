@@ -13,7 +13,7 @@ C6                                | T491B 4,7U 20    |   1    | für Variante 3 
 C11, C13, C21                     | X5R-G0805 10/16  |   3    | -
 C12, C14, C15, C22, C23, C25, C26 | X7R-G0805 100N   |   7    | -
 C24                               | X7R-G0805 1,0/25 |   1    | -
-FB1                               | LM21PG 300       |   1    | für Varianten 1 und 3 (Versorgung über die USB-Buchse)
+FB1                               | BLM21PG 300      |   1    | für Varianten 1 und 3 (Versorgung über die USB-Buchse)
 J2                                | MIC USB BBU      |   1    | für Varianten 1 und 3 (Versorgung über die USB-Buchse)
 J23                               | SMA BU P         |   1    | optional für eine externe Antenne
 LED11                             | LED 3MM GE       |   1    | -
