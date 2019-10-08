@@ -11,9 +11,13 @@ Hierbei sollte die Platine entweder über den USB-Stecker bzw. J1 *oder* über d
 Beim Anschließen der Versorgungsspannung muss der Taster SW12 gehalten werden, damit der ESP32 in den Programmiermodus wechselt.
 Dann kann die Firmware über die Arduino IDE (oder ein anderes Tool) über den Verbinder J11 mit einem FTDI-Adapter geladen werden.
 
+In Bestückungsvariante 3 (mit FT245) lässt sich der ESP32 auch über den USB-Port flashen.
+
 #### ATmega328p
 Mit dem ISP kann entweder direkt die Software aufgespielt werden, oder nur der Bootloader.
 Durch die Verwendung des Bootloaders kann die Software bequem über den FTDI-Adapter geändert werden.
+
+**Bei mir funktioniert momentan nur das Flashen per ISP!**
 
 Pin am ISP-Kabel | Bedeutung
 ---------------- | ----------
