@@ -2,7 +2,7 @@
 
 #### Reichelt
 
-[Bestellliste](https://www.reichelt.de/my/1602822)
+[Bestellliste für Variante 1](https://www.reichelt.de/my/1602822)
 
 Bauteil                           | Bestellnummer    | Anzahl | Kommentar
 --------------------------------- | ---------------- | ------ | ---------
