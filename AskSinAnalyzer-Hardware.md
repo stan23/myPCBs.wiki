@@ -2,7 +2,7 @@
 
 #### Reichelt
 
-[Bestellliste für Variante 1](https://www.reichelt.de/my/1602822)
+[Bestellliste für Bestückungsvariante 1](https://www.reichelt.de/my/1602822)
 
 Bauteil                           | Bestellnummer    | Anzahl | Kommentar
 --------------------------------- | ---------------- | ------ | ---------
@@ -27,7 +27,7 @@ R13, R14                          | RND 0805 1 10K   |   2    | für Variante 3 
 R12, R24                          | RND 0805 1 330   |   2    | -
 R22                               | RND 0805 1 1,0M  |   1    | -
 SW11                              | NT 04            |   1    | -
-SW12, SW13, SW14                  | TASTER 3301      |   2    | -
+SW12, SW13, SW14                  | TASTER 3301      |   3    | -
 U1                                | LM 1117 IMP3.3   |   1    | -
 U22                               | ATMEGA 328P-AU   |   1    | -
 Y21                               | CSTCC 8,00       |   1    | alternativ CSTCE 8,00 (kleiner und schwieriger zu löten)
