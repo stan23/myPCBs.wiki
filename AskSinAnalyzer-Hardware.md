@@ -42,7 +42,7 @@ Bauteil | Bestellnummer              | Anzahl | Kommentar
 U11     | 2,8 Zoll 240 x 320 SPI TFT |   1    | mit ILI9341 Interface-Chip [[Amazon]](https://www.amazon.de/BQLZR-Aufloesung-TFT-LCD-Farb-Port-Modul-ILI9341/dp/B017FZTIO6) [[AliExpress]](https://de.aliexpress.com/item/33012793224.html)
 U12     | ESP-WROOM-32               |   1    |
 U21     | CC1101 Funkmodul 868 MHz   |   1    | [[eBay]](https://www.ebay.de/itm/272455136087)
-        | ~8,3 cm Draht oder eine externe Antenne |   1    |
+-       | ~8,3 cm Draht oder eine externe Antenne |   1    |
 
 
 ### Programmieradapter
@@ -50,7 +50,7 @@ U21     | CC1101 Funkmodul 868 MHz   |   1    | [[eBay]](https://www.ebay.de/itm
 - 1x FTDI Adatper (z.B. [diesen hier](https://www.amazon.de/dp/B01N9RZK6I/))
 
 
-### Spannungsversorung
+### Spannungsversorgung
 
-Die Platine kann entweder über die Micro-USB-Buchse oder über J1 mit 5 Volt versorgt werden. Die Stromaufnahme liegt bei etwa 150 mA mit Display.
+Die Platine kann entweder über die Micro-USB-Buchse oder über die Lötaugen J1 mit 5 Volt versorgt werden. Die Stromaufnahme liegt bei etwa 150 mA mit Display.
 An J1 ist ein Verpolschutz vorhanden.
