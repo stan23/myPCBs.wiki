@@ -33,4 +33,8 @@ Ext  | 0xFF
 High | 0xD2
 Low  | 0xFF
 
+Mit [AVRDUDESS](https://github.com/zkemble/AVRDUDESS), einer GUI für AVRdude können bequem der Bootloader und die Fuses in einem Durchgang gebrannt werden.
+
+![AVRDUDESS](https://github.com/stan23/myPCBs/blob/master/AskSinAnalyzer/Bilder/AVRdudess_Bootloader_Fuses.png)
+
 Der FTDI-Adapter kann über den Verbinder J21 an der ATmega328p angeschlossen werden. Das funktioniert wie beim Arduino Pro Mini gewohnt ohne weitere Tastendrücke.
