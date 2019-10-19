@@ -22,7 +22,7 @@ Q1                                | IRLML 5203       |   1    | für Variante 2 
 Q11, Q12                          | BC 817 NXP       |   2    | für Variante 3 (USB-Debugging)
 R1                                | RND 0805 1 100K  |   1    | für Variante 2
 R2                                | RND 0805 1 200   |   1    | für Variante 1 (Versorgung über die USB-Buchse)
-R11, R21, R23                     | RND 0805 1 10K   |   3    | -
+R11, R15, R21, R23                | RND 0805 1 10K   |   4    | -
 R13, R14                          | RND 0805 1 10K   |   2    | für Variante 3 (USB-Debugging)
 R12, R24                          | RND 0805 1 330   |   2    | -
 R22                               | RND 0805 1 1,0M  |   1    | -
