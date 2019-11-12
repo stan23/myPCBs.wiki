@@ -23,12 +23,13 @@ Q11, Q12                          | BC 817 NXP       |   2    | für Variante 3 
 R1                                | RND 0805 1 100K  |   1    | für Variante 2
 R2                                | RND 0805 1 200   |   1    | für Variante 1 (Versorgung über die USB-Buchse)
 R11, R15, R21, R23                | RND 0805 1 10K   |   4    | -
-R13, R14                          | RND 0805 1 10K   |   2    | für Variante 3 (USB-Debugging)
+R13, R14                          | RND 0805 1 2,7K  |   2    | für Variante 3 (USB-Debugging)
 R12, R24                          | RND 0805 1 330   |   2    | -
 R22                               | RND 0805 1 1,0M  |   1    | -
 SW11                              | NT 04            |   1    | -
 SW12, SW13, SW14                  | TASTER 3301      |   3    | -
 U1                                | LM 1117 IMP3.3   |   1    | -
+U2                                | FT 245 RL        |   1    | für Variante 3 (USB-Debugging)
 U22                               | ATMEGA 328P-AU   |   1    | -
 Y21                               | CSTCC 8,00       |   1    | alternativ CSTCE 8,00 (kleiner und schwieriger zu löten)
 Verbindung zu U11                 | BL 1X20G 2,54    |   1    | optionale Buchsenleiste um das Display steckbar zu machen
