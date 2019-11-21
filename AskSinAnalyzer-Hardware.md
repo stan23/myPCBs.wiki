@@ -29,7 +29,7 @@ R22                               | RND 0805 1 1,0M  |   1    | -
 SW11                              | NT 04            |   1    | -
 SW12, SW13, SW14                  | TASTER 3301      |   3    | -
 U1                                | LM 1117 IMP3.3   |   1    | -
-U2                                | FT 245 RL        |   1    | für Variante 3 (USB-Debugging)
+U2                                | FT 232 RL        |   1    | für Variante 3 (USB-Debugging)
 U22                               | ATMEGA 328P-AU   |   1    | -
 Y21                               | CSTCC 8,00       |   1    | alternativ CSTCE 8,00 (kleiner und schwieriger zu löten)
 Verbindung zu U11                 | BL 1X20G 2,54    |   1    | optionale Buchsenleiste um das Display steckbar zu machen
