@@ -3,6 +3,7 @@
 #### Reichelt
 
 [Bestellliste für Bestückungsvariante 1](https://www.reichelt.de/my/1602822)
+[zusätzliche Teile für Option 3](https://www.reichelt.de/my/1649899)
 
 Bauteil                           | Bestellnummer    | Anzahl | Kommentar
 --------------------------------- | ---------------- | ------ | ---------
