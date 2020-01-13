@@ -10,7 +10,7 @@ Hierbei sollte die Platine entweder über den USB-Stecker bzw. J1 *oder* über d
 Der chip-interne LDO des FTDI-Adapter kann mit max. 50 mA zu schwach sein, dann besser mit einem externen Netzeil über den USB-Stecker bzw. J1 versorgen.
 
 #### ESP32
-Beim Anschließen der Versorgungsspannung muss der Taster SW12 gehalten werden, damit der ESP32 in den Programmiermodus wechselt.
+Damit der ESP32 in den Programmiermodus wechselt, muss der Taster **SW12** (*Boot*) gedrückt gehalten werden, während Taster **SW14** (*Reset*) kurz gedrückt wird.
 Dann kann die Firmware über die Arduino IDE (oder ein anderes Tool) über den Verbinder J11 mit einem FTDI-Adapter geladen werden.
 
 In Bestückungsvariante 3 (mit FT245) lässt sich der ESP32 auch über den USB-Port flashen.
