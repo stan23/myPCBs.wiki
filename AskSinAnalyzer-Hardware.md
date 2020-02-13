@@ -4,8 +4,6 @@
 
 [Bestellliste für Bestückungsvariante 1](https://www.reichelt.de/my/1602822)
 
-[zusätzliche Teile für Option 3](https://www.reichelt.de/my/1649899)
-
 Bauteil                           | Bestellnummer    | Anzahl | Kommentar
 --------------------------------- | ---------------- | ------ | ---------
 C1, C2                            | T491B 22U 16     |   2    | -
@@ -42,10 +40,15 @@ Verbindung zu U11                 | BL 1X20G 2,54    |   1    | optionale Buchse
 
 Bauteil | Bestellnummer              | Anzahl | Kommentar
 ------- | -------------------------- | ------ | ---------
+SW1     | DPDT (2x UM) Schiebeschalter | 1    | Rastermaß 2,54 m
 U11     | 2,8 Zoll 240 x 320 SPI TFT |   1    | mit ILI9341 Interface-Chip [[Amazon]](https://www.amazon.de/BQLZR-Aufloesung-TFT-LCD-Farb-Port-Modul-ILI9341/dp/B017FZTIO6) [[AliExpress]](https://de.aliexpress.com/item/33012793224.html)
 U12     | ESP-WROOM-32               |   1    |
 U21     | CC1101 Funkmodul 868 MHz   |   1    | [[eBay]](https://www.ebay.de/itm/272455136087)
 ~       | ~8,3 cm Draht oder eine externe Antenne |   1    | 868 MHz SMA male gewinkelt [[Amazon]](https://www.amazon.de/gp/product/B078Y54T3D/)  [[AliExpress]](https://de.aliexpress.com/item/32974352350.html)
+
+
+[zusätzliche Teile für Option 3](https://www.reichelt.de/my/1649899)
+
 
 
 ### Programmieradapter
