@@ -5,7 +5,7 @@ Manche ESP-Module kommen beim Anstecken der Versorgungsspannung nicht aus dem Re
 
 Die 4 DIP-Schalter auf der Rückseite haben folgende Bedeutung, von unten nach oben:
 * DIP1: Details anzeigen
-* DIP2: Online-Modus: WLAN ist aktiv, und es wird versucht die Gerätenamen aufzulösen
+* DIP2: Online-Modus: WiFi ist aktiv, und es wird versucht die Gerätenamen aufzulösen
 * DIP3: Linien anzeigen
 * DIP4: legt fest ob die Wasserstandsanzeige beim RSSI-Level nur für Rauschen oder alle Telegramme gilt
 
@@ -16,6 +16,7 @@ Die 3 Taster sind von links nach rechts:
 2. ESP Reset: um den ESP neu zu starten
 3. ESP Boot: muss beim Reset gedrückt werden um in den Bootloader zu springen
 
+Wenn DIP2 _online_ aktiv ist, aber noch keine WiFi-Zugangsdaten hinterlegt sind, wechselt der Analyzer auch ohne Tastendruck in den AP-Mode.
 
 Im AP-Mode mit dem WiFi "_Analyzer-AP_" verbinden und 192.168.4.1 verbinden. Dort kann dann SSID, Passwort, CCU-IP und weiteres eingegeben werden. Anschließend verbindet sich der Analyzer mit dem WiFi.
 
