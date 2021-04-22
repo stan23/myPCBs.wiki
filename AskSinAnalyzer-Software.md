@@ -7,13 +7,16 @@ Jérômes Projektverzeichnis: [AskSinAnalyzer](https://github.com/jp112sdl/AskSi
 
 Hierbei sollte die Platine entweder über den USB-Stecker bzw. J1 *oder* über den FTDI-Adapter versorgt werden.
 
-Der chip-interne LDO des FTDI-Adapter kann mit max. 50 mA zu schwach sein, dann besser mit einem externen Netzeil über den USB-Stecker bzw. J1 versorgen.
+Der chip-interne LDO des FTDI-Adapter kann mit max. 50 mA zu schwach sein, dann besser mit einem externen Netzteil über den USB-Stecker bzw. J1 versorgen.
 
 #### ESP32
 Damit der ESP32 in den Programmiermodus wechselt, muss der Taster **SW12** (*Boot*) gedrückt gehalten werden, während Taster **SW14** (*Reset*) kurz gedrückt wird.
 Dann kann die Firmware über die Arduino IDE (oder ein anderes Tool) über den Verbinder J11 mit einem FTDI-Adapter geladen werden.
 
 In Bestückungsvariante 3 (mit FT245) lässt sich der ESP32 auch über den USB-Port flashen.
+
+#### ❗ Falls zum ESP32 keine Verbindung hergestellt werden kann, bitte das Display abstecken.
+Hintergrund ist eine ungenutzte Verbindung vom Touch-Controller des Displays zum Pin IO2, die dazu führen kann dass der ESP32 nicht in den notwendigen Bootloadermodus wechselt.
 
 #### ATmega328p
 Mit dem ISP kann entweder direkt die Software aufgespielt werden, oder nur der Bootloader.
